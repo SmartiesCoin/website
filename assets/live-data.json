@@ -1,26 +1,26 @@
 {
-  "fetched_at": "2026-12-03T18:19:09Z",
+  "fetched_at": "2026-12-04T09:45:02Z",
   "summary": {
-    "difficulty": "0.01046342089599518",
+    "difficulty": "-",
     "difficultyHybrid": "",
-    "supply": "13284252",
-    "hashrate": "0.3531",
-    "lastPrice": "0.00018554",
-    "lastUSDPrice": "0.0001854129051",
-    "connections": 11,
-    "blockcount": 278940,
-    "masternodeCountOnline": 87,
-    "masternodeCountOffline": 16
+    "supply": "13287987",
+    "hashrate": "0",
+    "lastPrice": "0.00018672",
+    "lastUSDPrice": "0.00018650191104",
+    "connections": "-",
+    "blockcount": "-",
+    "masternodeCountOnline": "-",
+    "masternodeCountOffline": "-"
   },
   "current_price": {
     "last_price_btc": null,
-    "last_price_usd": "0.0001854129051"
+    "last_price_usd": "0.00018650191104"
   },
   "masternode_stats": null,
   "release": {
-    "tag_name": "v0.5.3.1",
-    "name": "Smartiecoin Core v0.5.3.1 — listening-node DoS hotfix",
-    "html_url": "https://github.com/SmartiesCoin/Smartiecoin/releases/tag/v0.5.3.1",
-    "published_at": "2026-11-17T22:53:24Z"
+    "tag_name": "v0.5.3.2",
+    "name": "Smartiecoin Core v0.5.3.2 — seed refresh",
+    "html_url": "https://github.com/SmartiesCoin/Smartiecoin/releases/tag/v0.5.3.2",
+    "published_at": "2026-12-03T20:26:29Z"
   }
 }
