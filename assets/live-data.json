@@ -1,20 +1,20 @@
 {
-  "fetched_at": "2026-12-16T03:14:21Z",
+  "fetched_at": "2026-12-16T14:34:19Z",
   "summary": {
-    "difficulty": "0.00978690721336951",
+    "difficulty": "0.009946326112312212",
     "difficultyHybrid": "",
-    "supply": "13664997",
-    "hashrate": "343.9067",
-    "lastPrice": "0.00011913",
-    "lastUSDPrice": "0.00011900407959",
-    "connections": 11,
-    "blockcount": 287401,
+    "supply": "13679442",
+    "hashrate": "411.0965",
+    "lastPrice": "0.00011848",
+    "lastUSDPrice": "0.00011838486056",
+    "connections": 10,
+    "blockcount": 287723,
     "masternodeCountOnline": 92,
     "masternodeCountOffline": 13
   },
   "current_price": {
     "last_price_btc": null,
-    "last_price_usd": "0.00011900407959"
+    "last_price_usd": "0.00011838486056"
   },
   "masternode_stats": null,
   "release": {
