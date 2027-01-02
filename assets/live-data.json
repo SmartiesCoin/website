@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2027-01-02T00:38:15Z",
+  "fetched_at": "2027-01-02T07:09:37Z",
   "summary": {
-    "difficulty": "0.01238108930537243",
+    "difficulty": "0.01636144934454339",
     "difficultyHybrid": "",
-    "supply": "14185467",
-    "hashrate": "499.2866",
+    "supply": "14194062",
+    "hashrate": "438.0154",
     "lastPrice": "0",
     "lastUSDPrice": "0",
-    "connections": 10,
-    "blockcount": 298967,
+    "connections": 11,
+    "blockcount": 299158,
     "masternodeCountOnline": 92,
     "masternodeCountOffline": 13
   },
